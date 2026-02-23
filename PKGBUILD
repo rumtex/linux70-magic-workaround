@@ -80,13 +80,14 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}-${_rc}.tar.gz
         # AMD patches
         # [PATCH v8] Add AMD ISP4 driver
         # https://patchew.org/linux/20260212083426.216430-1-Bin.Du@amd.com/
-        0001-media-platform-amd-Introduce-amd-isp4-capture-driver.patch
-        0002-media-platform-amd-low-level-support-for-isp4-firmware.patch
-        0003-media-platform-amd-Add-isp4-fw-and-hw-interface.patch
-        0004-media-platform-amd-isp4-subdev-and-firmware-loading-handling-added.patch
-        0005-media-platform-amd-isp4-video-node-and-buffers-handling-added.patch
-        0006-media-platform-amd-isp4-debug-fs-logging-and-more-descriptive-errors.patch
-        0007-Documentation-add-documentation-of-AMD-isp-4-driver.patch
+        # Broken due: https://github.com/torvalds/linux/commit/b70886ff5833cf499e77af77d2324ce8f68b60ce
+        #0001-media-platform-amd-Introduce-amd-isp4-capture-driver.patch
+        #0002-media-platform-amd-low-level-support-for-isp4-firmware.patch
+        #0003-media-platform-amd-Add-isp4-fw-and-hw-interface.patch
+        #0004-media-platform-amd-isp4-subdev-and-firmware-loading-handling-added.patch
+        #0005-media-platform-amd-isp4-video-node-and-buffers-handling-added.patch
+        #0006-media-platform-amd-isp4-debug-fs-logging-and-more-descriptive-errors.patch
+        #0007-Documentation-add-documentation-of-AMD-isp-4-driver.patch
         # Add MT7902 driver
         # https://github.com/nbd168/wireless/commit/4eefc435c985f4dfdba9afb1c705f0e17377c084
         0000-wifi-mt76-mt7921-Replace-deprecated-PCI-function.patch
@@ -147,13 +148,6 @@ sha256sums=('6d6b2bd13fe95ea48c4901ca5b451ebbc536c6301049d1fb70568d5d8756aadb'
             '3d37e1f54290bad1b7a4c5c45046341dc4c1bfc2f8648b7754bf0bd9705b3a35'
             'f8cf8ad3e17857b51c3f7dd954eb5ac7ba44bfe0302a40e70b2c496573407edf'
             'd1af366cc8c7a8e0c21aff8f0606be51c4faab015c46ee7327950a1f1dfb8277'
-            '25bb7bbbba3b3dd55134cc42b651c7b1db24185ad9fafe2134a506303f14612c'
-            '011da142f4e914799d1d91db9c8c5ca8cda087af863e081e044052103d6d8fa2'
-            '35da2519290a33f8fac3aabdb0df23cfbbf2c3361d54891d0c8105e6f3e585c0'
-            '66cb551ba71b6f725e62a48d7393e39b959f7674182eb440a298a80eed1ae688'
-            'c512b612c3e84425d9f821654db099654bc291e7fc31b97bfa76d62c6c47f8b3'
-            '203b232c4ffd7ff4e6a4fd43dc1585d79fc4ea272204cfc519da4c8bb8849b55'
-            '583d393867172206356236171e15502d5b9cfc398e611fc1a706a9cd34c2b15a'
             '3fe7ca8c5eeb3f5c5ff578e1f04b17c2b798d08bc558dffe0f2bfdf716db7741'
             'bda8e95f3091068f18bc58832d21c6891141e9c2f554bb22abe40d2b7651c5f5'
             '0ae19158cdfc2aca0ff274fcb85cc7541d44edacb4bd58911a72739f1c1f8e0d'
