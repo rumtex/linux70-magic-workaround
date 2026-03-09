@@ -1,7 +1,7 @@
 From: Bin Du <Bin.Du@amd.com>
-Subject: [PATCH v8 5/7] media: platform: amd: isp4 video node and buffers
+Subject: [PATCH v9 5/7] media: platform: amd: isp4 video node and buffers
  handling added
-Date: Thu, 12 Feb 2026 16:34:24 +0800
+Date: Mon, 2 Mar 2026 15:30:18 +0800
 Content-Type: text/plain; charset="utf-8"
 
 Isp video implements v4l2 video interface and supports NV12 and YUYV. It
@@ -23,9 +23,9 @@ Tested-by: Kate Hsuan <hpa@redhat.com>
  drivers/media/platform/amd/isp4/isp4.c        |  11 +
  drivers/media/platform/amd/isp4/isp4_subdev.c |  13 +-
  drivers/media/platform/amd/isp4/isp4_subdev.h |   2 +
- drivers/media/platform/amd/isp4/isp4_video.c  | 799 ++++++++++++++++++
+ drivers/media/platform/amd/isp4/isp4_video.c  | 797 ++++++++++++++++++
  drivers/media/platform/amd/isp4/isp4_video.h  |  57 ++
- 7 files changed, 883 insertions(+), 4 deletions(-)
+ 7 files changed, 881 insertions(+), 4 deletions(-)
  create mode 100644 drivers/media/platform/amd/isp4/isp4_video.c
  create mode 100644 drivers/media/platform/amd/isp4/isp4_video.h
 
@@ -138,10 +138,10 @@ index ceade9fec5d9..ddf6bdf4a62a 100644
  
 diff --git a/drivers/media/platform/amd/isp4/isp4_video.c b/drivers/media/platform/amd/isp4/isp4_video.c
 new file mode 100644
-index 000000000000..15a7d7c1e4c6
+index 000000000000..91a984c22f32
 --- /dev/null
 +++ b/drivers/media/platform/amd/isp4/isp4_video.c
-@@ -0,0 +1,799 @@
+@@ -0,0 +1,797 @@
 +// SPDX-License-Identifier: GPL-2.0+
 +/*
 + * Copyright (C) 2025 Advanced Micro Devices, Inc.
@@ -830,8 +830,6 @@ index 000000000000..15a7d7c1e4c6
 +
 +static const struct vb2_ops isp4vid_qops = {
 +	.queue_setup = isp4vid_qops_queue_setup,
-+	.wait_prepare = vb2_ops_wait_prepare,
-+	.wait_finish = vb2_ops_wait_finish,
 +	.buf_init = isp4vid_qops_buf_init,
 +	.buf_cleanup = isp4vid_qops_buf_cleanup,
 +	.start_streaming = isp4vid_qops_start_streaming,

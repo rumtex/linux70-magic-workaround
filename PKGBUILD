@@ -7,9 +7,9 @@
 _basekernel=7.0
 _basever=${_basekernel//.}
 _kernelname=-MANJARO
-_rc=rc2
+_rc=rc3
 pkgbase=linux${_basever}
-pkgver=7.0.0rc2
+pkgver=7.0.0rc3
 pkgrel=1
 arch=('x86_64')
 url="https://www.kernel.org/"
@@ -78,16 +78,15 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}-${_rc}.tar.gz
         # Lenovo Legion Go S
         0000-HID-Add-Legion-Go-S-Driver.patch
         # AMD patches
-        # [PATCH v8] Add AMD ISP4 driver
-        # https://patchew.org/linux/20260212083426.216430-1-Bin.Du@amd.com/
-        # Broken due: https://github.com/torvalds/linux/commit/b70886ff5833cf499e77af77d2324ce8f68b60ce
-        #0001-media-platform-amd-Introduce-amd-isp4-capture-driver.patch
-        #0002-media-platform-amd-low-level-support-for-isp4-firmware.patch
-        #0003-media-platform-amd-Add-isp4-fw-and-hw-interface.patch
-        #0004-media-platform-amd-isp4-subdev-and-firmware-loading-handling-added.patch
-        #0005-media-platform-amd-isp4-video-node-and-buffers-handling-added.patch
-        #0006-media-platform-amd-isp4-debug-fs-logging-and-more-descriptive-errors.patch
-        #0007-Documentation-add-documentation-of-AMD-isp-4-driver.patch
+        # [PATCH v9] Add AMD ISP4 driver
+        # https://patchew.org/linux/20260302073020.148277-1-Bin.Du@amd.com/
+        0001-media-platform-amd-Introduce-amd-isp4-capture-driver.patch
+        0002-media-platform-amd-low-level-support-for-isp4-firmware.patch
+        0003-media-platform-amd-Add-isp4-fw-and-hw-interface.patch
+        0004-media-platform-amd-isp4-subdev-and-firmware-loading-handling-added.patch
+        0005-media-platform-amd-isp4-video-node-and-buffers-handling-added.patch
+        0006-media-platform-amd-isp4-debug-fs-logging-and-more-descriptive-errors.patch
+        0007-Documentation-add-documentation-of-AMD-isp-4-driver.patch
         # Add MT7902 driver
         # https://github.com/nbd168/wireless/commit/4eefc435c985f4dfdba9afb1c705f0e17377c084
         0000-wifi-mt76-mt7921-Replace-deprecated-PCI-function.patch
@@ -115,7 +114,7 @@ else
   _srcdir="linux-${_basekernel}"
 fi
 
-sha256sums=('0652a525d118bf00cdea25897ee3af77581c9ba94de8c709fef98cc0e9b31dd7'
+sha256sums=('da4699f4243576c86aee08900c2bb8b6dd3ec0821786c2915f471ebfc4067459'
             '86868a2850390d78e8cfdbc2213db3fa653dab2cd829b05355be856228b8d465'
             'e5e98d62b63704cecdf32dbe6a9bafea6e70b23fa8e01fe96ca220ac6036392e'
             'c21170eba77438abb8b8ab02aeccf16bfb2467a01303509945aa6b3a0fd16d31'
@@ -148,6 +147,13 @@ sha256sums=('0652a525d118bf00cdea25897ee3af77581c9ba94de8c709fef98cc0e9b31dd7'
             '3d37e1f54290bad1b7a4c5c45046341dc4c1bfc2f8648b7754bf0bd9705b3a35'
             'f8cf8ad3e17857b51c3f7dd954eb5ac7ba44bfe0302a40e70b2c496573407edf'
             'd1af366cc8c7a8e0c21aff8f0606be51c4faab015c46ee7327950a1f1dfb8277'
+            '38d37291ba949c803e714a390106d24cd060cb45d6afffb82ea5bda3532104a1'
+            '6d703ceb74759109dd2b50285ee73ef0f113726529dd5637c15ea6f9008bdd99'
+            '5a5857961f2f7d1750c2637f105845a4785a6634cc0365f0a56f4d9d04ce4797'
+            '49f138d898c8e3bb9bf1da8fe8532638ea881243cc8f4f1b52fcdacb40b5fa45'
+            '9dd912133e479c8b2cc2dea4724a576f47187b3e9bad3996ba11af974758930b'
+            'd7793f0630e31c5f525472e618b2f869839f230ba4c446f1b588a406321a55e4'
+            '0c937f51788577ef0033b7022f149b1371b0bb6aa891d1fe5ff615c6fd4c4f22'
             '3fe7ca8c5eeb3f5c5ff578e1f04b17c2b798d08bc558dffe0f2bfdf716db7741'
             'bda8e95f3091068f18bc58832d21c6891141e9c2f554bb22abe40d2b7651c5f5'
             '0ae19158cdfc2aca0ff274fcb85cc7541d44edacb4bd58911a72739f1c1f8e0d'
