@@ -1,7 +1,7 @@
 From: Bin Du <Bin.Du@amd.com>
-Subject: [PATCH v9 6/7] media: platform: amd: isp4 debug fs logging and  more
+Subject: [PATCH v10 6/7] media: platform: amd: isp4 debug fs logging and  more
  descriptive errors
-Date: Mon, 2 Mar 2026 15:30:19 +0800
+Date: Fri, 20 Mar 2026 16:41:45 +0800
 Content-Type: text/plain; charset="utf-8"
 
 Add debug fs for isp4 driver and add more detailed descriptive error info
@@ -29,10 +29,10 @@ Tested-by: Kate Hsuan <hpa@redhat.com>
  create mode 100644 drivers/media/platform/amd/isp4/isp4_debug.h
 
 diff --git a/MAINTAINERS b/MAINTAINERS
-index 80c966fde0b4..8478789ac265 100644
+index a67dfb050df9..ec0a4d49f4d8 100644
 --- a/MAINTAINERS
 +++ b/MAINTAINERS
-@@ -1145,6 +1145,8 @@ F:	drivers/media/platform/amd/isp4/Kconfig
+@@ -1174,6 +1174,8 @@ F:	drivers/media/platform/amd/isp4/Kconfig
  F:	drivers/media/platform/amd/isp4/Makefile
  F:	drivers/media/platform/amd/isp4/isp4.c
  F:	drivers/media/platform/amd/isp4/isp4.h
@@ -594,4 +594,4 @@ index ddf6bdf4a62a..20ea08a830af 100644
  
  int isp4sd_init(struct isp4_subdev *isp_subdev, struct v4l2_device *v4l2_dev,
 -- 
-2.34.1
+2.53.0

@@ -78,8 +78,8 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}-${_rc}.tar.gz
         # Lenovo Legion Go S
         0000-HID-Add-Legion-Go-S-Driver.patch
         # AMD patches
-        # [PATCH v9] Add AMD ISP4 driver
-        # https://patchew.org/linux/20260302073020.148277-1-Bin.Du@amd.com/
+        # [PATCH v10] Add AMD ISP4 driver
+        # https://patchew.org/linux/20260320084146.200988-1-Bin.Du@amd.com/
         0001-media-platform-amd-Introduce-amd-isp4-capture-driver.patch
         0002-media-platform-amd-low-level-support-for-isp4-firmware.patch
         0003-media-platform-amd-Add-isp4-fw-and-hw-interface.patch
@@ -87,6 +87,8 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}-${_rc}.tar.gz
         0005-media-platform-amd-isp4-video-node-and-buffers-handling-added.patch
         0006-media-platform-amd-isp4-debug-fs-logging-and-more-descriptive-errors.patch
         0007-Documentation-add-documentation-of-AMD-isp-4-driver.patch
+        # https://lore.kernel.org/linux-i2c/20260320201302.3490570-1-pratap.nirujogi@amd.com/
+        0001-i2c-designware-amdisp-Fix-resume-probe-race-condition-issue.patch
         # Add MT7902 driver
         # https://github.com/nbd168/wireless/commit/4eefc435c985f4dfdba9afb1c705f0e17377c084
         0000-wifi-mt76-mt7921-Replace-deprecated-PCI-function.patch
@@ -115,7 +117,7 @@ else
 fi
 
 sha256sums=('b8511d900fefdffccbba42ae693e90e1ca32e4664f0fc0868ea3be717dbc07f0'
-            'f0bf8c8dcece78a795e5563ec884430151bc691122b396728c8230271b622cd4'
+            '721e3c8f99a27f8d1a5593340461a9f8dfb074863a7f76e66fea1de3ab3ae5f6'
             'e5e98d62b63704cecdf32dbe6a9bafea6e70b23fa8e01fe96ca220ac6036392e'
             'c21170eba77438abb8b8ab02aeccf16bfb2467a01303509945aa6b3a0fd16d31'
             '37f3222fafbe67dec3740933be37867e0c378468f71e9a6d5d6a07c2a2a568fe'
@@ -147,13 +149,14 @@ sha256sums=('b8511d900fefdffccbba42ae693e90e1ca32e4664f0fc0868ea3be717dbc07f0'
             '3d37e1f54290bad1b7a4c5c45046341dc4c1bfc2f8648b7754bf0bd9705b3a35'
             'f8cf8ad3e17857b51c3f7dd954eb5ac7ba44bfe0302a40e70b2c496573407edf'
             'd1af366cc8c7a8e0c21aff8f0606be51c4faab015c46ee7327950a1f1dfb8277'
-            '38d37291ba949c803e714a390106d24cd060cb45d6afffb82ea5bda3532104a1'
-            '6d703ceb74759109dd2b50285ee73ef0f113726529dd5637c15ea6f9008bdd99'
-            '5a5857961f2f7d1750c2637f105845a4785a6634cc0365f0a56f4d9d04ce4797'
-            '49f138d898c8e3bb9bf1da8fe8532638ea881243cc8f4f1b52fcdacb40b5fa45'
-            '9dd912133e479c8b2cc2dea4724a576f47187b3e9bad3996ba11af974758930b'
-            'd7793f0630e31c5f525472e618b2f869839f230ba4c446f1b588a406321a55e4'
-            '0c937f51788577ef0033b7022f149b1371b0bb6aa891d1fe5ff615c6fd4c4f22'
+            'bc8a907cf1104e8095e37a7930f2626bf84ce50b8abae88f477a4af49473353e'
+            'f7fb0259e4e6ef98c202e9e86b041a2e726bec933806e4d5e25c1a93017011ac'
+            '82ec8a7a07074bff100b0e16a99527f86ddaa3359acfe62ab680ee4979897989'
+            '7c12ba33d4b3eb0ae37967164c749c3486ed9af0e576a4df50584e7ed7fd7ae6'
+            'c1a79be91d9f0a965373c8e4434eb2284d1a668e8bc8993d549f3d04e85e12af'
+            '57e286988c936b2d59108e0fd96f80a8eea4969e192c919cb6df72b3258ecf9b'
+            'b0a8d569c75782f8db903b37aba68e4587bc87e33fd5b3a798ab87fbba2e13c0'
+            '55721459cc2776bff021e36ad22473286bbcec5a4baea302fb592dd16de19c27'
             '3fe7ca8c5eeb3f5c5ff578e1f04b17c2b798d08bc558dffe0f2bfdf716db7741'
             'bda8e95f3091068f18bc58832d21c6891141e9c2f554bb22abe40d2b7651c5f5'
             '0ae19158cdfc2aca0ff274fcb85cc7541d44edacb4bd58911a72739f1c1f8e0d'
