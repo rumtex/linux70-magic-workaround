@@ -87,8 +87,6 @@ source=(https://git.kernel.org/torvalds/t/linux-${_basekernel}-${_rc}.tar.gz
         0005-media-platform-amd-isp4-video-node-and-buffers-handling-added.patch
         0006-media-platform-amd-isp4-debug-fs-logging-and-more-descriptive-errors.patch
         0007-Documentation-add-documentation-of-AMD-isp-4-driver.patch
-        # https://lore.kernel.org/linux-i2c/20260320201302.3490570-1-pratap.nirujogi@amd.com/
-        0001-i2c-designware-amdisp-Fix-resume-probe-race-condition-issue.patch
         # Add MT7902 driver
         # https://github.com/nbd168/wireless/commit/4eefc435c985f4dfdba9afb1c705f0e17377c084
         0000-wifi-mt76-mt7921-Replace-deprecated-PCI-function.patch
@@ -156,7 +154,6 @@ sha256sums=('32b49483739dd37a53856ca23729e62bc9fb4265db357923727d1c822b68c4b8'
             'c1a79be91d9f0a965373c8e4434eb2284d1a668e8bc8993d549f3d04e85e12af'
             '57e286988c936b2d59108e0fd96f80a8eea4969e192c919cb6df72b3258ecf9b'
             'b0a8d569c75782f8db903b37aba68e4587bc87e33fd5b3a798ab87fbba2e13c0'
-            '55721459cc2776bff021e36ad22473286bbcec5a4baea302fb592dd16de19c27'
             '3fe7ca8c5eeb3f5c5ff578e1f04b17c2b798d08bc558dffe0f2bfdf716db7741'
             'bda8e95f3091068f18bc58832d21c6891141e9c2f554bb22abe40d2b7651c5f5'
             '0ae19158cdfc2aca0ff274fcb85cc7541d44edacb4bd58911a72739f1c1f8e0d'
