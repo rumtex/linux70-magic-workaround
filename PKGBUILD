@@ -32,8 +32,9 @@ options=(
   !debug
   !strip
 )
-source=(#https://git.kernel.org/torvalds/t/linux-${_basekernel}-${_rc}.tar.gz
-        https://github.com/torvalds/linux/archive/refs/tags/v${_basekernel}.tar.gz
+source=( https://www.kernel.org/pub/linux/kernel/v7.x/linux-${_basekernel}.tar.xz
+        #https://git.kernel.org/torvalds/t/linux-${_basekernel}-${_rc}.tar.gz
+        #https://github.com/torvalds/linux/archive/refs/tags/v${_basekernel}.tar.gz
         #https://www.kernel.org/pub/linux/kernel/v7.x/patch-${pkgver}.xz
         config
         # ARCH Patches
@@ -115,7 +116,7 @@ else
   _srcdir="linux-${_basekernel}"
 fi
 
-sha256sums=('10eaff9abda7fe367071393ed27e56c1bbe36fc8fb719a40e7e07b7bf6538fed'
+sha256sums=('bb7f6d80b387c757b7d14bb93028fcb90f793c5c0d367736ee815a100b3891f0'
             '721e3c8f99a27f8d1a5593340461a9f8dfb074863a7f76e66fea1de3ab3ae5f6'
             'e5e98d62b63704cecdf32dbe6a9bafea6e70b23fa8e01fe96ca220ac6036392e'
             'c21170eba77438abb8b8ab02aeccf16bfb2467a01303509945aa6b3a0fd16d31'
